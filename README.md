@@ -427,9 +427,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **GitHub:** [@rehmanpranto](https://github.com/rehmanpranto)
 
-**Portfolio:** [Your Portfolio Link]
+**Portfolio:** [rehmanpranto.github.io/Portfolio](https://rehmanpranto.github.io/Portfolio/)
 
-**LinkedIn:** [Your LinkedIn Profile]
+**LinkedIn:** [linkedin.com/in/rahmanpranto](https://www.linkedin.com/in/rahmanpranto/)
 
 ---
 
